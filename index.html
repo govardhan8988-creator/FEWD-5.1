@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BRGRR Builder</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>BRGRR — Build Your Burger</h1>
+    <div id="auth">
+      <form id="loginForm">
+        <input id="username" placeholder="Enter name to login" />
+        <button type="submit">Login</button>
+      </form>
+      <p id="welcomeMessage"></p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Toppings</h2>
+      <div id="toppings" class="toppings"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Your Burger</h2>
+
+      <form id="burger-form">
+        <label for="bun">Choose a Bun:</label>
+        <select id="bun" required>
+          <option value="">--Select Bun--</option>
+          <option value="plain">Plain</option>
+          <option value="sesame">Sesame</option>
+          <option value="gluten-free">Gluten-Free</option>
+        </select>
+        <p id="form-feedback" class="feedback"></p>
+        <ul id="burger-list" class="burger-list"></ul>
+
+        <p class="price">Total Price: ₹<span id="price">0</span></p>
+
+        <div class="controls">
+          <button id="save-btn" type="button">Save Combo</button>
+          <button id="place-order" type="button">Place Order</button>
+        </div>
+      </form>
+
+      <h3>Order History (session)</h3>
+      <ul id="orderHistory" class="order-history"></ul>
+    </section>
+
+    <section class="panel">
+      <h2>Recommended for You</h2>
+      <div id="recommendations" class="recommendations"></div>
+
+      <h3>Checkout Summary</h3>
+      <div id="checkout" class="checkout">
+        <p id="checkout-info">No checkout in progress.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="muted">Tip: This is a demo using localStorage & sessionStorage — try saving combos and reloading the page.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
